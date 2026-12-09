@@ -1,0 +1,9 @@
+[project]
+name = "qamomile-national-quantum-fest-2026"
+version = "0.1.0"
+description = "Repository for the Qamomile lecture at National Quantum Fest 2026"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "jupyter-book>=2.1.6",
+]

@@ -1,0 +1,16 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 807851de-07c1-4081-a830-a4aff509f26b
+  github: https://github.com/Jij-Inc/Qamomile-National-Quantum-Fest-2026
+  toc:
+    - file: index.md
+
+site:
+  template: book-theme
+  title: Qamomile Lecture at National Quantum Fest 2026
+  options:
+    favicon: ./assets/qamomile_logo.png
+    logo: ./assets/qamomile_logo.png
+    style: ./assets/custom-theme.css
+    folders: true
