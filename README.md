@@ -6,6 +6,10 @@ Visit the [lecture website](https://jij-inc.github.io/Qamomile-National-Quantum-
 
 > **Version note:** This lecture is based on **Qamomile v0.17.0**. Qamomile is under active development, and future releases may introduce breaking changes that require updates to the code in this lecture.
 
+## Notebook
+
+The [graph-partition notebook](docs/graph_partition_qaoa.ipynb) contains the lecture example and optional experiments, with saved results. It uses Qamomile 0.17.0. Run the installation cell in your own environment before running the examples.
+
 ## Build the Website Locally
 
 Use Python 3.11 or later and [uv](https://docs.astral.sh/uv/getting-started/installation/):

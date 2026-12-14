@@ -30,4 +30,6 @@ No prior experience with Qamomile is required.
 
 ## Materials
 
-The lecture materials will be published on this page.
+Read the [graph-partition notebook](graph_partition_qaoa.ipynb) with saved results, or download it to review the lecture and try the examples yourself.
+
+{download}`Download the notebook <graph_partition_qaoa.ipynb>`

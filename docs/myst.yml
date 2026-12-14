@@ -5,6 +5,7 @@ project:
   github: https://github.com/Jij-Inc/Qamomile-National-Quantum-Fest-2026
   toc:
     - file: index.md
+    - file: graph_partition_qaoa.ipynb
 
 site:
   template: book-theme
