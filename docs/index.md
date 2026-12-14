@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: graph_partition_qaoa.ipynb
+    filename: graph_partition_qaoa.ipynb
+    title: Download notebook (.ipynb)
+---
+
 # Qamomile Lecture at National Quantum Fest 2026
 
 We are delighted to give a lecture on Qamomile at [National Quantum Fest 2026](https://nationalquantumfest.com/)! The lecture will be held as follows:
@@ -32,4 +39,4 @@ No prior experience with Qamomile is required.
 
 Read the [graph-partition notebook](graph_partition_qaoa.ipynb) with saved results, or download it to review the lecture and try the examples yourself.
 
-{download}`Download the notebook <graph_partition_qaoa.ipynb>`
+To save a copy, open **Downloads** (↓) above and choose **Download notebook (.ipynb)**.
