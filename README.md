@@ -6,20 +6,33 @@ Visit the [lecture website](https://jij-inc.github.io/Qamomile-National-Quantum-
 
 > **Version note:** This lecture is based on **Qamomile v0.17.0**. Qamomile is under active development, and future releases may introduce breaking changes that require updates to the code in this lecture.
 
-## Notebook
+## Local Setup
 
-The [graph-partition notebook](docs/graph_partition_qaoa.ipynb) contains the lecture example and optional experiments, with saved results. It uses Qamomile 0.17.0. Run the installation cell in your own environment before running the examples.
-
-## Build the Website Locally
-
-Use Python 3.11 or later and [uv](https://docs.astral.sh/uv/getting-started/installation/):
+Use Python 3.11 or later and [uv](https://docs.astral.sh/uv/getting-started/installation/) to install the dependencies for both the notebook and the website.
 
 ```bash
 git clone https://github.com/Jij-Inc/Qamomile-National-Quantum-Fest-2026.git
 cd Qamomile-National-Quantum-Fest-2026
 uv sync --locked
+```
+
+## Notebook
+
+Open the [graph-partition notebook](docs/graph_partition_qaoa.ipynb) in your browser to explore the lecture example, optional experiments and saved results.
+
+```bash
+uv run --locked jupyter notebook docs/graph_partition_qaoa.ipynb
+```
+
+After `uv sync --locked`, you can skip the first `%pip install` cell. If you downloaded only the notebook, run that cell once before running the examples.
+
+## Build the Website Locally
+
+Run these commands from the repository root after the [local setup](#local-setup).
+
+```bash
 cd docs
-uv run jupyter book build --html
+uv run --locked jupyter book build --html
 ```
 
 The website is written to `docs/_build/html/`.

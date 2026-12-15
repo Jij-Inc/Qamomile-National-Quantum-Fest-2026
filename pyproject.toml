@@ -5,5 +5,15 @@ description = "Repository for the Qamomile lecture at National Quantum Fest 2026
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "ipykernel",
+    "jijmodeling>=2",
     "jupyter-book>=2.1.6",
+    "matplotlib",
+    "networkx",
+    "notebook>=7",
+    "numpy",
+    "pandas",
+    "pip",
+    "qamomile[qiskit]==0.17.0",
+    "scipy",
 ]
